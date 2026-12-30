@@ -52,7 +52,7 @@ cd video-converter
 
 ```bash
 cd backend
-go mod init video-converter
+go mod init ViCon/backend
 go run .
 ```
 
